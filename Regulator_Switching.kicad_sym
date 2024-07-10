@@ -43359,7 +43359,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "wide range,  low noise, buck boost, charge pump, DFN-12"
+		(property "ki_keywords" "widerange  lownoise buckboost chargepump"
 			(at 0 0 0)
 			(effects
 				(font
@@ -43378,17 +43378,6 @@
 			)
 		)
 		(symbol "LTC3245xDE_0_0"
-			(rectangle
-				(start -15.24 15.24)
-				(end 15.24 -15.24)
-				(stroke
-					(width 0.1524)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 			(pin input line
 				(at -17.78 10.16 0)
 				(length 2.54)
@@ -43498,7 +43487,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -11.43 0)
+				(at -17.78 -10.16 0)
 				(length 2.54)
 				(name "SEL2"
 					(effects
@@ -43535,6 +43524,17 @@
 			)
 		)
 		(symbol "LTC3245xDE_1_0"
+			(rectangle
+				(start -15.24 15.24)
+				(end 15.24 -15.24)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(pin passive line
 				(at 0 -17.78 90)
 				(length 2.54) hide
@@ -126292,7 +126292,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "wide range,  low noise, buck boost, charge pump, MSOP-12"
+		(property "ki_keywords" "widerange  lownoise buckboost chargepump"
 			(at 0 0 0)
 			(effects
 				(font
