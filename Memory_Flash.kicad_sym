@@ -16557,7 +16557,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:Winbond_USON-8-1EP_4x3mm_P0.8mm_EP0.2x2.4mm"
+		(property "Footprint" "Package_SON:Winbond_USON-8-1EP_3x4mm_P0.8mm_EP0.2x3.2mm"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16593,7 +16593,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*USON*4x3mm*P0.8mm*"
+		(property "ki_fp_filters" "*USON*3x4mm*P0.8mm*"
 			(at 0 0 0)
 			(effects
 				(font
