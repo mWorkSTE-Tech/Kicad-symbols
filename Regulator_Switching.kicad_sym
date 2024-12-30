@@ -126298,7 +126298,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*MSOP-12*3x4mm*P0.65mm*EP1.65x2.85mm*"
+		(property "ki_fp_filters" "*MSOP*3x4mm*P0.65mm*EP1.65x2.85mm*"
 			(at 0 0 0)
 			(effects
 				(font
