@@ -43292,7 +43292,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 13.97 -19.304 0)
+			(at 3.81 -15.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43301,7 +43301,7 @@
 			)
 		)
 		(property "Value" "LTC3245xDE"
-			(at 3.556 -21.336 0)
+			(at 3.81 -17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43310,17 +43310,16 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:DFN-12-1EP_3x4mm_P0.5mm_EP1.7x3.3mm"
-			(at 25.4 -53.34 0)
+			(at 0 -34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
 		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc3245.pdf"
-			(at 24.13 -45.72 0)
+			(at 0 -31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43328,27 +43327,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Wide VIN Range, Low Noise, 250mA Buck-Boost Charge Pump, DFN-12, MSOP-12"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Linear Technology"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 0 0 0)
+		(property "Description" "Wide VIN Range, Low Noise, 250mA Buck-Boost Charge Pump, DFN-12"
+			(at 0 -29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43376,7 +43356,7 @@
 		)
 		(symbol "LTC3245xDE_0_0"
 			(pin input line
-				(at -17.78 10.16 0)
+				(at -12.7 7.62 0)
 				(length 2.54)
 				(name "VIN"
 					(effects
@@ -43394,7 +43374,7 @@
 				)
 			)
 			(pin passive line
-				(at 5.08 17.78 270)
+				(at 5.08 15.24 270)
 				(length 2.54)
 				(name "C-"
 					(effects
@@ -43412,7 +43392,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -17.78 90)
+				(at 0 -15.24 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -43430,7 +43410,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 0 0)
+				(at -12.7 0 0)
 				(length 2.54)
 				(name "~{BURST}"
 					(effects
@@ -43448,7 +43428,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -7.62 0)
+				(at -12.7 -5.08 0)
 				(length 2.54)
 				(name "SEL1"
 					(effects
@@ -43466,7 +43446,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -10.16 0)
+				(at -12.7 -7.62 0)
 				(length 2.54)
 				(name "SEL2"
 					(effects
@@ -43484,7 +43464,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 17.78 270)
+				(at -5.08 15.24 270)
 				(length 2.54)
 				(name "C+"
 					(effects
@@ -43504,8 +43484,8 @@
 		)
 		(symbol "LTC3245xDE_1_0"
 			(rectangle
-				(start -15.24 15.24)
-				(end 15.24 -15.24)
+				(start -10.16 12.7)
+				(end 10.16 -12.7)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -43515,7 +43495,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 10.16 180)
+				(at 12.7 7.62 180)
 				(length 2.54)
 				(name "VOUT"
 					(effects
@@ -43533,7 +43513,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -17.78 90)
+				(at 0 -15.24 90)
 				(length 2.54) hide
 				(name "EP"
 					(effects
@@ -43550,8 +43530,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at -17.78 10.16 0)
+			(pin power_in line
+				(at -12.7 7.62 0)
 				(length 2.54) hide
 				(name "VIN"
 					(effects
@@ -43569,7 +43549,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 10.16 0)
+				(at -12.7 7.62 0)
 				(length 2.54) hide
 				(name "VIN"
 					(effects
@@ -43587,7 +43567,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 -7.62 180)
+				(at 12.7 -5.08 180)
 				(length 2.54)
 				(name "OUTS/ADJ"
 					(effects
@@ -43605,7 +43585,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 0 180)
+				(at 12.7 0 180)
 				(length 2.54)
 				(name "PGOOD"
 					(effects
@@ -126226,7 +126206,7 @@
 	(symbol "LTC3245xMSE"
 		(extends "LTC3245xDE")
 		(property "Reference" "U"
-			(at 13.97 -19.304 0)
+			(at 3.81 -15.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -126235,7 +126215,7 @@
 			)
 		)
 		(property "Value" "LTC3245xMSE"
-			(at 3.556 -21.336 0)
+			(at 3.81 -17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -126243,18 +126223,17 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-12-1EP_3x4mm_P0.65mm_EP1.65x2.85mm"
-			(at 25.4 -53.34 0)
+		(property "Footprint" "Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm"
+			(at 0 -34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
 		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc3245.pdf"
-			(at 24.13 -45.72 0)
+			(at 0 -31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -126262,26 +126241,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Wide VIN Range, Low Noise, 250mA Buck-Boost Charge Pump, DFN-12, MSOP-12"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Linear Technology"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 0 0 0)
+		(property "Description" "Wide VIN Range, Low Noise, 250mA Buck-Boost Charge Pump, MSOP-12"
+			(at 0 -29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
