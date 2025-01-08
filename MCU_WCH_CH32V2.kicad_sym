@@ -2234,7 +2234,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "NanjingQinheng WCH RISC-V MCU, 128KB flash, 64KB RAM, 144 MHz, 2.4-3.6V, 21 GPIO, ADC, OpAmp, CAN, USB, ETH, 10M PHY, BLE 5.3, QFN-28"
+		(property "Description" "NanjingQinheng RISC-V Micro-controller, 128KB flash, 64KB RAM, 144 MHz, 2.4-3.6V, 21 GPIO, ADC, OpAmp, CAN, USB, ETH, 10M PHY, BLE 5.3, QFN-28"
 			(at -0.508 39.37 0)
 			(effects
 				(font
@@ -2243,7 +2243,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "RISCV WCH MCU"
+		(property "ki_keywords" "RISCV WCH MCU operational-amplifier"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2252,7 +2252,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "QFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
+		(property "ki_fp_filters" "QFN*4x4mm*P0.4mm*EP2.7x2.7mm*"
 			(at 0 0 0)
 			(effects
 				(font
