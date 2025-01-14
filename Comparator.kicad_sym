@@ -12190,7 +12190,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Single, 1.6V-6.5V, 315nA Quiescent, Open-Drain Output, Comparator, SOT-23-5"
+		(property "Description" "Single, 1.6V-6.5V, 315nA Quiescent, Open-Drain Output, Comparator, North-west pinout, SOT-23-5"
 			(at 0 -10.16 0)
 			(effects
 				(font
@@ -12258,7 +12258,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Single, 1.6V-6.5V, 315nA Quiescent, Open-Drain Output, Comparator, SC-70"
+		(property "Description" "Single, 1.6V-6.5V, 315nA Quiescent, Open-Drain Output, Comparator, South-east pinout, SC-70"
 			(at 0 -10.16 0)
 			(effects
 				(font
@@ -12326,7 +12326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Single, 1.6V-6.5V, 315nA Quiescent, Open-Drain Output, Comparator, SC-70"
+		(property "Description" "Single, 1.6V-6.5V, 315nA Quiescent, Open-Drain Output, Comparator, North-west pinout, SC-70"
 			(at 0 -10.16 0)
 			(effects
 				(font
