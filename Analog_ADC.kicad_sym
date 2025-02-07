@@ -43984,21 +43984,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Single channel 12bit SAR Analog to Digital Converter, I2C Interface, SOT-23-6"
+		(property "Description" "Single channel 12bit SAR Analog to Digital Converter, I2C Interface, SOT-23-5"
 			(at 2.032 -25.654 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
-			)
-		)
-		(property "ki_locked" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "ki_keywords" "ADC 1ch"
@@ -44070,7 +44062,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at -12.7 0 0)
 				(length 3.81)
 				(name "A_{IN}"
