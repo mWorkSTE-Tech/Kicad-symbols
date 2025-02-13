@@ -61633,7 +61633,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_CSP:ST_WLCSP-80_3.50x3.27mm_P0.35mm_Stagger"
+		(property "Footprint" "Package_CSP:ST_WLCSP-80_3.5x3.27mm_Layout10x16_P0.35mm_Stagger_Offcenter"
 			(at -27.94 -53.34 0)
 			(effects
 				(font
@@ -61670,7 +61670,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "ST*WLCSP*3.50x3.27mm*P0.35mm*Stagger*"
+		(property "ki_fp_filters" "ST*WLCSP*3.5x3.27mm*Layout10x16*P0.35mm*Stagger*Offcenter*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -111478,7 +111478,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_CSP:ST_WLCSP-80_3.50x3.27mm_P0.35mm_Stagger"
+		(property "Footprint" "Package_CSP:ST_WLCSP-80_3.5x3.27mm_Layout10x16_P0.35mm_Stagger_Offcenter"
 			(at -27.94 -53.34 0)
 			(effects
 				(font
@@ -111515,7 +111515,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "ST*WLCSP*3.50x3.27mm*P0.35mm*Stagger*"
+		(property "ki_fp_filters" "ST*WLCSP*3.5x3.27mm*Layout10x16*P0.35mm*Stagger*Offcenter*"
 			(at 0 0 0)
 			(effects
 				(font
