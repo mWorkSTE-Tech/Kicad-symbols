@@ -17765,7 +17765,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -14.224 24.384 0)
+			(at -14.224 21.844 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17773,7 +17773,7 @@
 			)
 		)
 		(property "Value" "ES8388"
-			(at 9.144 24.384 0)
+			(at 9.144 21.844 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17827,7 +17827,7 @@
 		)
 		(symbol "ES8388_1_1"
 			(rectangle
-				(start -15.24 22.86)
+				(start -15.24 20.32)
 				(end 12.7 -20.32)
 				(stroke
 					(width 0.254)
@@ -17838,79 +17838,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 17.78 0)
-				(length 2.54)
-				(name "LIN1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
 				(at -17.78 15.24 0)
-				(length 2.54)
-				(name "RIN1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "23"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -17.78 12.7 0)
-				(length 2.54)
-				(name "LIN2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "22"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -17.78 10.16 0)
-				(length 2.54)
-				(name "RIN2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -17.78 5.08 0)
 				(length 2.54)
 				(name "MCLK"
 					(effects
@@ -17928,7 +17856,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 2.54 0)
+				(at -17.78 12.7 0)
 				(length 2.54)
 				(name "SCLK"
 					(effects
@@ -17946,7 +17874,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 0 0)
+				(at -17.78 10.16 0)
 				(length 2.54)
 				(name "LRCK"
 					(effects
@@ -17964,7 +17892,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -2.54 0)
+				(at -17.78 7.62 0)
 				(length 2.54)
 				(name "DSDIN"
 					(effects
@@ -17982,7 +17910,7 @@
 				)
 			)
 			(pin output line
-				(at -17.78 -5.08 0)
+				(at -17.78 5.08 0)
 				(length 2.54)
 				(name "ASDOUT"
 					(effects
@@ -18000,7 +17928,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -10.16 0)
+				(at -17.78 0 0)
 				(length 2.54)
 				(name "CDATA"
 					(effects
@@ -18020,7 +17948,7 @@
 				(alternate "SPI_DIN" input line)
 			)
 			(pin input line
-				(at -17.78 -12.7 0)
+				(at -17.78 -2.54 0)
 				(length 2.54)
 				(name "CCLK"
 					(effects
@@ -18040,7 +17968,7 @@
 				(alternate "SPI_CLK" input line)
 			)
 			(pin input line
-				(at -17.78 -15.24 0)
+				(at -17.78 -5.08 0)
 				(length 2.54)
 				(name "CE"
 					(effects
@@ -18059,8 +17987,62 @@
 				(alternate "AD0" input line)
 				(alternate "~{SPI_CS}" input line)
 			)
+			(pin input line
+				(at -17.78 -10.16 0)
+				(length 2.54)
+				(name "VREF"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 -12.7 0)
+				(length 2.54)
+				(name "ADCVREF"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 -15.24 0)
+				(length 2.54)
+				(name "VMID"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin power_in line
-				(at -5.08 25.4 270)
+				(at -5.08 22.86 270)
 				(length 2.54)
 				(name "DVDD"
 					(effects
@@ -18096,7 +18078,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 25.4 270)
+				(at -2.54 22.86 270)
 				(length 2.54)
 				(name "PVDD"
 					(effects
@@ -18132,7 +18114,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 25.4 270)
+				(at 0 22.86 270)
 				(length 2.54)
 				(name "AVDD"
 					(effects
@@ -18168,7 +18150,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 25.4 270)
+				(at 2.54 22.86 270)
 				(length 2.54)
 				(name "HPVDD"
 					(effects
@@ -18204,7 +18186,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 12.7 5.08 180)
+				(at 12.7 -10.16 180)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -18223,7 +18205,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 12.7 2.54 180)
+				(at 12.7 -12.7 180)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -18241,8 +18223,80 @@
 					)
 				)
 			)
+			(pin input line
+				(at 15.24 15.24 180)
+				(length 2.54)
+				(name "LIN1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 12.7 180)
+				(length 2.54)
+				(name "RIN1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 10.16 180)
+				(length 2.54)
+				(name "LIN2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 7.62 180)
+				(length 2.54)
+				(name "RIN2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output line
-				(at 15.24 17.78 180)
+				(at 15.24 2.54 180)
 				(length 2.54)
 				(name "LOUT1"
 					(effects
@@ -18260,7 +18314,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 15.24 180)
+				(at 15.24 0 180)
 				(length 2.54)
 				(name "ROUT1"
 					(effects
@@ -18278,7 +18332,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 12.7 180)
+				(at 15.24 -2.54 180)
 				(length 2.54)
 				(name "LOUT2"
 					(effects
@@ -18296,7 +18350,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 10.16 180)
+				(at 15.24 -5.08 180)
 				(length 2.54)
 				(name "ROUT2"
 					(effects
@@ -18306,60 +18360,6 @@
 					)
 				)
 				(number "14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 15.24 -10.16 180)
-				(length 2.54)
-				(name "VREF"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 15.24 -12.7 180)
-				(length 2.54)
-				(name "ADCVREF"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "19"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 15.24 -15.24 180)
-				(length 2.54)
-				(name "VMID"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
 					(effects
 						(font
 							(size 1.27 1.27)
