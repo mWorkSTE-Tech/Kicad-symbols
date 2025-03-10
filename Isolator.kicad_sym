@@ -51231,7 +51231,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Low Power Dual-Channel 2/0 Digital Isolator, 100Mbps 11ns, Fail-Safe High, SO8"
+		(property "Description" "Low Power Dual-Channel 2/0 Digital Isolator, 100Mbps 11ns, Fail-Safe High, SOIC-8 (150mil)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -51602,7 +51602,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Low Power Dual-Channel 1/1 Digital Isolator, 100Mbps 11ns, Fail-Safe High, SO8"
+		(property "Description" "Low Power Dual-Channel 1/1 Digital Isolator, 100Mbps 11ns, Fail-Safe High, SOIC-8 (150mil)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -98969,7 +98969,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Low Power Dual-Channel 2/0 Digital Isolator, 100Mbps 11ns, Fail-Safe High, SO8"
+		(property "Description" "Low Power Dual-Channel 2/0 Digital Isolator, 100Mbps 11ns, Fail-Safe High, SOIC-8 (300mil)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -99034,7 +99034,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Low Power Dual-Channel 1/1 Digital Isolator, 100Mbps 11ns, Fail-Safe High, SO8"
+		(property "Description" "Low Power Dual-Channel 1/1 Digital Isolator, 100Mbps 11ns, Fail-Safe High, SOIC-8 (300mil)"
 			(at 0 0 0)
 			(effects
 				(font
