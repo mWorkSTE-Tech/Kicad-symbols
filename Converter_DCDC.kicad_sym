@@ -65239,7 +65239,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_TRACO_TRI10_Dual_THT"
+		(property "Footprint" "Converter_DCDC:Converter_DCDC_TRACO_TRI10_Single_THT"
 			(at 0 -8.89 0)
 			(effects
 				(font
