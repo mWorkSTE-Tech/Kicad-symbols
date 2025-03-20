@@ -8709,7 +8709,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_TRACO_TMPW5-xxx_THT"
+		(property "Footprint" "Converter_ACDC:Converter_ACDC_TRACO_TMPW5-1xx_THT"
 			(at 0 -8.636 0)
 			(effects
 				(font
@@ -19687,7 +19687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_TRACO_TMPW5-xxx_THT"
+		(property "Footprint" "Converter_ACDC:Converter_ACDC_TRACO_TMPW5-1xx_THT"
 			(at 0 -8.636 0)
 			(effects
 				(font
@@ -19751,7 +19751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_TRACO_TMPW5-xxx_THT"
+		(property "Footprint" "Converter_ACDC:Converter_ACDC_TRACO_TMPW5-1xx_THT"
 			(at 0 -8.636 0)
 			(effects
 				(font
@@ -19815,7 +19815,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_ACDC:Converter_ACDC_TRACO_TMPW5-xxx_THT"
+		(property "Footprint" "Converter_ACDC:Converter_ACDC_TRACO_TMPW5-1xx_THT"
 			(at 0 -8.636 0)
 			(effects
 				(font
