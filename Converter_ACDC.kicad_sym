@@ -8701,7 +8701,7 @@
 				)
 			)
 		)
-		(property "Value" "TMPW 5-103"
+		(property "Value" "TMPW5-103"
 			(at 1.778 6.35 0)
 			(effects
 				(font
@@ -19679,7 +19679,7 @@
 				)
 			)
 		)
-		(property "Value" "TMPW 5-105"
+		(property "Value" "TMPW5-105"
 			(at 1.778 6.35 0)
 			(effects
 				(font
@@ -19743,7 +19743,7 @@
 				)
 			)
 		)
-		(property "Value" "TMPW 5-112"
+		(property "Value" "TMPW5-112"
 			(at 1.778 6.35 0)
 			(effects
 				(font
@@ -19807,7 +19807,7 @@
 				)
 			)
 		)
-		(property "Value" "TMPW 5-124"
+		(property "Value" "TMPW5-124"
 			(at 1.778 6.35 0)
 			(effects
 				(font
