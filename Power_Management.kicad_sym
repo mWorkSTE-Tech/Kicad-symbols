@@ -36339,7 +36339,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "HTSSOP*1EP*4.4x5mm*P0.65mm*"
+		(property "ki_fp_filters" "HTSSOP*1EP*4.4x5mm*P0.65mm*Mask2.66x2.46mm*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -48849,7 +48849,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "HTSSOP*1EP*4.4x5mm*P0.65mm*"
+		(property "ki_fp_filters" "HTSSOP*1EP*4.4x5mm*P0.65mm*Mask2.66x2.46mm*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49041,7 +49041,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "HTSSOP*1EP*4.4x5mm*P0.65mm*"
+		(property "ki_fp_filters" "HTSSOP*1EP*4.4x5mm*P0.65mm*Mask2.66x2.46mm*"
 			(at 0 0 0)
 			(effects
 				(font
