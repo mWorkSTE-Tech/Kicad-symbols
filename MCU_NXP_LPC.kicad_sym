@@ -3,9 +3,6 @@
 	(generator "kicad_symbol_editor")
 	(generator_version "9.0")
 	(symbol "LPC1102UK"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -52,7 +49,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -376,9 +373,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC1104UK"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -425,7 +419,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -749,9 +743,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC1111FHN33-101"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -798,7 +789,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1428,9 +1419,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC1112FHI33-102"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1477,7 +1465,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2107,9 +2095,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC1113FBD48-301"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2156,7 +2141,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3056,9 +3041,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC11E12FBD48-201"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4010,9 +3992,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC11U12FBD48-201"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4059,7 +4038,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5005,7 +4984,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5951,7 +5930,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -8661,9 +8640,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC1763FBD100"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -14239,9 +14215,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC2141FBD64"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -14288,7 +14261,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 16-bit, 32-bit, ARM7, NXP, microcontroller"
+		(property "ki_keywords" "ARM 16-bit 32-bit ARM7 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -15476,9 +15449,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC811M001JDH16"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -15527,7 +15497,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -15851,9 +15821,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC812M101JD20"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -15903,7 +15870,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16299,9 +16266,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC812M101JDH20"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -16350,7 +16314,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -16746,9 +16710,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC812M101JTB16"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -16798,7 +16759,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -17122,9 +17083,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC822M101JDH20"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -17174,7 +17132,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -17570,9 +17528,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "LPC822M101JHI33"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -17622,7 +17577,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18296,7 +18251,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18360,7 +18315,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18424,7 +18379,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18488,7 +18443,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18552,7 +18507,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18616,7 +18571,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18680,7 +18635,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18744,7 +18699,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18808,7 +18763,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18872,7 +18827,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -18936,7 +18891,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19000,7 +18955,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19064,7 +19019,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19128,7 +19083,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19192,7 +19147,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19256,7 +19211,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19320,7 +19275,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19384,7 +19339,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19448,7 +19403,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19512,7 +19467,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19576,7 +19531,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19640,7 +19595,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19704,7 +19659,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19768,7 +19723,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19832,7 +19787,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19896,7 +19851,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -19960,7 +19915,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20024,7 +19979,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20088,7 +20043,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20152,7 +20107,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20216,7 +20171,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20280,7 +20235,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20344,7 +20299,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20408,7 +20363,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20472,7 +20427,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20536,7 +20491,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20600,7 +20555,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20664,7 +20619,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20728,7 +20683,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20792,7 +20747,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20856,7 +20811,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20920,7 +20875,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -20984,7 +20939,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21048,7 +21003,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21112,7 +21067,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21176,7 +21131,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21240,7 +21195,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21304,7 +21259,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21368,7 +21323,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21432,7 +21387,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21630,7 +21585,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21694,7 +21649,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21758,7 +21713,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21822,7 +21777,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21886,7 +21841,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -21950,7 +21905,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22014,7 +21969,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22078,7 +22033,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22142,7 +22097,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22206,7 +22161,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22270,7 +22225,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22334,7 +22289,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22398,7 +22353,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22462,7 +22417,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22526,7 +22481,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22590,7 +22545,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22654,7 +22609,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22718,7 +22673,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22782,7 +22737,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22846,7 +22801,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -22910,7 +22865,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23294,7 +23249,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M3, M3, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M3 M3 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23358,7 +23313,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M3, M3, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M3 M3 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23422,7 +23377,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M3, M3, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M3 M3 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23486,7 +23441,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M3, M3, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M3 M3 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23550,7 +23505,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M3, M3, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M3 M3 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23678,7 +23633,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M3, M3, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M3 M3 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23742,7 +23697,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 16-bit, 32-bit, ARM7, NXP, microcontroller"
+		(property "ki_keywords" "ARM 16-bit 32-bit ARM7 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23806,7 +23761,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 16-bit, 32-bit, ARM7, NXP, microcontroller"
+		(property "ki_keywords" "ARM 16-bit 32-bit ARM7 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23870,7 +23825,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 16-bit, 32-bit, ARM7, NXP, microcontroller"
+		(property "ki_keywords" "ARM 16-bit 32-bit ARM7 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -23934,7 +23889,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 16-bit, 32-bit, ARM7, NXP, microcontroller"
+		(property "ki_keywords" "ARM 16-bit 32-bit ARM7 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24000,7 +23955,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24067,7 +24022,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24134,7 +24089,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24201,7 +24156,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
@@ -24268,7 +24223,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "ARM, 32-bit, Cortex-M0, M0, NXP, microcontroller"
+		(property "ki_keywords" "ARM 32-bit Cortex-M0 M0 NXP microcontroller"
 			(at 0 0 0)
 			(effects
 				(font
