@@ -184,7 +184,7 @@
 			)
 		)
 		(symbol "ABS2_1_1"
-			(pin passive line
+			(pin power_out line
 				(at -7.62 0 0)
 				(length 2.54)
 				(name "-"
@@ -202,7 +202,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 7.62 270)
 				(length 2.54)
 				(name "~"
@@ -220,7 +220,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 -7.62 90)
 				(length 2.54)
 				(name "~"
@@ -238,7 +238,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 7.62 0 180)
 				(length 2.54)
 				(name "+"
@@ -1983,7 +1983,7 @@
 			)
 		)
 		(symbol "DF005S_1_1"
-			(pin passive line
+			(pin power_out line
 				(at -7.62 0 0)
 				(length 2.54)
 				(name "-"
@@ -2001,7 +2001,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 7.62 270)
 				(length 2.54)
 				(name "~"
@@ -2019,7 +2019,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 -7.62 90)
 				(length 2.54)
 				(name "~"
@@ -2037,7 +2037,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 7.62 0 180)
 				(length 2.54)
 				(name "+"
@@ -3122,7 +3122,7 @@
 			)
 		)
 		(symbol "KBU4A_1_1"
-			(pin passive line
+			(pin power_out line
 				(at -7.62 0 0)
 				(length 2.54)
 				(name "-"
@@ -3140,7 +3140,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 7.62 270)
 				(length 2.54)
 				(name "~"
@@ -3158,7 +3158,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 -7.62 90)
 				(length 2.54)
 				(name "~"
@@ -3176,7 +3176,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 7.62 0 180)
 				(length 2.54)
 				(name "+"
@@ -3379,7 +3379,7 @@
 			)
 		)
 		(symbol "MB2S_1_1"
-			(pin passive line
+			(pin power_out line
 				(at -7.62 0 0)
 				(length 2.54)
 				(name "-"
@@ -3397,7 +3397,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 7.62 270)
 				(length 2.54)
 				(name "~"
@@ -3415,7 +3415,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 -7.62 90)
 				(length 2.54)
 				(name "~"
@@ -3433,7 +3433,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 7.62 0 180)
 				(length 2.54)
 				(name "+"
@@ -3636,7 +3636,7 @@
 			)
 		)
 		(symbol "MBL104S_1_1"
-			(pin passive line
+			(pin power_out line
 				(at -7.62 0 0)
 				(length 2.54)
 				(name "-"
@@ -3654,7 +3654,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 7.62 270)
 				(length 2.54)
 				(name "~"
@@ -3672,7 +3672,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 -7.62 90)
 				(length 2.54)
 				(name "~"
@@ -3690,7 +3690,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 7.62 0 180)
 				(length 2.54)
 				(name "+"
@@ -3885,7 +3885,7 @@
 					(type none)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at -7.62 0 0)
 				(length 2.54)
 				(name "-"
@@ -3903,7 +3903,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 7.62 270)
 				(length 2.54)
 				(name "~"
@@ -3921,7 +3921,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 -7.62 90)
 				(length 2.54)
 				(name "~"
@@ -3939,7 +3939,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 7.62 0 180)
 				(length 2.54)
 				(name "+"
