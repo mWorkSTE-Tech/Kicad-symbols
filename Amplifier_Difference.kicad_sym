@@ -467,7 +467,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -23.368 20.447 0)
+			(at -12.7 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -476,7 +476,7 @@
 			)
 		)
 		(property "Value" "AD8264"
-			(at -23.368 18.542 0)
+			(at -12.7 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -484,7 +484,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_CSP:LFCSP-40-1EP_6x6mm_P0.5mm_EP3.9x3.9mm"
+		(property "Footprint" "Package_DFN_QFN:HVQFN-40-1EP_6x6mm_P0.5mm_EP4.1x4.1mm"
 			(at 0 -1.27 0)
 			(effects
 				(font
@@ -494,7 +494,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD8264.pdf"
-			(at 15.24 -20.32 0)
+			(at 15.494 -7.366 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -502,7 +502,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Quad, 235 MHz, DC-Coupled VGA and Differential Output Amplifier"
+		(property "Description" "Quad, 235 MHz, DC-Coupled VGA and Differential Output Amplifier, QFN-40"
 			(at 0 -1.27 0)
 			(effects
 				(font
@@ -520,7 +520,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "LFCSP*6x6mm*"
+		(property "ki_fp_filters" "HVQFN*6x6mm*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -531,8 +531,8 @@
 		)
 		(symbol "AD8264_0_1"
 			(rectangle
-				(start -22.86 17.78)
-				(end 22.86 -17.78)
+				(start -12.7 33.02)
+				(end 12.7 -33.02)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -544,349 +544,7 @@
 		)
 		(symbol "AD8264_1_1"
 			(pin input line
-				(at -25.4 10.16 0)
-				(length 2.54)
-				(name "IPN1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -25.4 7.62 0)
-				(length 2.54)
-				(name "OPP1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -25.4 5.08 0)
-				(length 2.54)
-				(name "OPP2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -25.4 2.54 0)
-				(length 2.54)
-				(name "IPN2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -25.4 0 0)
-				(length 2.54)
-				(name "IPP2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -25.4 -2.54 0)
-				(length 2.54)
-				(name "IPP3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -25.4 -5.08 0)
-				(length 2.54)
-				(name "IPN3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -25.4 -7.62 0)
-				(length 2.54)
-				(name "OPP3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -25.4 -10.16 0)
-				(length 2.54)
-				(name "OPP4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -25.4 -12.7 0)
-				(length 2.54)
-				(name "IPN4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -15.24 20.32 270)
-				(length 2.54)
-				(name "COMM"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "41"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -10.16 20.32 270)
-				(length 2.54)
-				(name "IPP1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "40"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -10.16 -20.32 90)
-				(length 2.54)
-				(name "IPP4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -7.62 20.32 270)
-				(length 2.54)
-				(name "COMM"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "39"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -7.62 -20.32 90)
-				(length 2.54)
-				(name "COMM"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -5.08 20.32 270)
-				(length 2.54)
-				(name "GNH1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "38"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -5.08 -20.32 90)
-				(length 2.54)
-				(name "GNH4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -2.54 20.32 270)
-				(length 2.54)
-				(name "GNH2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "37"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -2.54 -20.32 90)
-				(length 2.54)
-				(name "GNH3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 0 20.32 270)
+				(at -15.24 25.4 0)
 				(length 2.54)
 				(name "GNLO"
 					(effects
@@ -904,7 +562,7 @@
 				)
 			)
 			(pin input line
-				(at 0 -20.32 90)
+				(at -15.24 22.86 0)
 				(length 2.54)
 				(name "VOCM"
 					(effects
@@ -921,17 +579,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 2.54 20.32 270)
+			(pin input line
+				(at -15.24 17.78 0)
 				(length 2.54)
-				(name "VPOS"
+				(name "IPP1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "35"
+				(number "40"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -939,53 +597,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 2.54 -20.32 90)
+			(pin passive line
+				(at -15.24 15.24 0)
 				(length 2.54)
-				(name "VPOS"
+				(name "IPN1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "16"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 5.08 20.32 270)
-				(length 2.54)
-				(name "VNEG"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "34"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 5.08 -20.32 90)
-				(length 2.54)
-				(name "VNEG"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "17"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -994,7 +616,25 @@
 				)
 			)
 			(pin input line
-				(at 7.62 20.32 270)
+				(at -15.24 12.7 0)
+				(length 2.54)
+				(name "GNH1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 10.16 0)
 				(length 2.54)
 				(name "OFS1"
 					(effects
@@ -1012,16 +652,34 @@
 				)
 			)
 			(pin input line
-				(at 7.62 -20.32 90)
+				(at -15.24 5.08 0)
 				(length 2.54)
-				(name "OSF4"
+				(name "IPP2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "18"
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.24 2.54 0)
+				(length 2.54)
+				(name "IPN2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1030,7 +688,25 @@
 				)
 			)
 			(pin input line
-				(at 10.16 20.32 270)
+				(at -15.24 0 0)
+				(length 2.54)
+				(name "GNH2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -2.54 0)
 				(length 2.54)
 				(name "OFS2"
 					(effects
@@ -1048,7 +724,61 @@
 				)
 			)
 			(pin input line
-				(at 10.16 -20.32 90)
+				(at -15.24 -7.62 0)
+				(length 2.54)
+				(name "IPP3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.24 -10.16 0)
+				(length 2.54)
+				(name "IPN3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -12.7 0)
+				(length 2.54)
+				(name "GNH3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -15.24 0)
 				(length 2.54)
 				(name "OFS3"
 					(effects
@@ -1065,8 +795,228 @@
 					)
 				)
 			)
+			(pin input line
+				(at -15.24 -20.32 0)
+				(length 2.54)
+				(name "IPP4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.24 -22.86 0)
+				(length 2.54)
+				(name "IPN4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -25.4 0)
+				(length 2.54)
+				(name "GNH4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -27.94 0)
+				(length 2.54)
+				(name "OSF4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 35.56 270)
+				(length 2.54)
+				(name "VPOS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -2.54 35.56 270)
+				(length 2.54)
+				(hide yes)
+				(name "VPOS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -35.56 90)
+				(length 2.54)
+				(name "COMM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -35.56 90)
+				(length 2.54)
+				(hide yes)
+				(name "COMM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -35.56 90)
+				(length 2.54)
+				(hide yes)
+				(name "COMM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 35.56 270)
+				(length 2.54)
+				(name "VNEG"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 35.56 270)
+				(length 2.54)
+				(hide yes)
+				(name "VNEG"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output line
-				(at 12.7 20.32 270)
+				(at 15.24 17.78 180)
+				(length 2.54)
+				(name "OPP1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 15.24 180)
 				(length 2.54)
 				(name "VGA1"
 					(effects
@@ -1084,43 +1034,7 @@
 				)
 			)
 			(pin output line
-				(at 12.7 -20.32 90)
-				(length 2.54)
-				(name "VGA4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 25.4 10.16 180)
-				(length 2.54)
-				(name "VOL1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "30"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 25.4 7.62 180)
+				(at 15.24 12.7 180)
 				(length 2.54)
 				(name "VOH1"
 					(effects
@@ -1138,16 +1052,16 @@
 				)
 			)
 			(pin output line
-				(at 25.4 5.08 180)
+				(at 15.24 10.16 180)
 				(length 2.54)
-				(name "VOH2"
+				(name "VOL1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "28"
+				(number "30"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1156,16 +1070,16 @@
 				)
 			)
 			(pin output line
-				(at 25.4 2.54 180)
+				(at 15.24 5.08 180)
 				(length 2.54)
-				(name "VOL2"
+				(name "OPP2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "27"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1174,7 +1088,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 0 180)
+				(at 15.24 2.54 180)
 				(length 2.54)
 				(name "VGA2"
 					(effects
@@ -1192,7 +1106,61 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -2.54 180)
+				(at 15.24 0 180)
+				(length 2.54)
+				(name "VOH2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -2.54 180)
+				(length 2.54)
+				(name "VOL2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -7.62 180)
+				(length 2.54)
+				(name "OPP3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -10.16 180)
 				(length 2.54)
 				(name "VGA3"
 					(effects
@@ -1210,25 +1178,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -5.08 180)
-				(length 2.54)
-				(name "VOL3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 25.4 -7.62 180)
+				(at 15.24 -12.7 180)
 				(length 2.54)
 				(name "VOH3"
 					(effects
@@ -1246,7 +1196,61 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -10.16 180)
+				(at 15.24 -15.24 180)
+				(length 2.54)
+				(name "VOL3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -20.32 180)
+				(length 2.54)
+				(name "OPP4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -22.86 180)
+				(length 2.54)
+				(name "VGA4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -25.4 180)
 				(length 2.54)
 				(name "VOH4"
 					(effects
@@ -1264,7 +1268,7 @@
 				)
 			)
 			(pin output line
-				(at 25.4 -12.7 180)
+				(at 15.24 -27.94 180)
 				(length 2.54)
 				(name "VOL4"
 					(effects
