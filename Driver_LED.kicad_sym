@@ -40906,7 +40906,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "led driver"
+		(property "ki_keywords" "led driver PWM"
 			(at 0 0 0)
 			(effects
 				(font
