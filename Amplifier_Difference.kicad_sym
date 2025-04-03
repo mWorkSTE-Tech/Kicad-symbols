@@ -502,7 +502,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Quad, 235 MHz, DC-Coupled VGA and Differential Output Amplifier, QFN-40"
+		(property "Description" "Quad, 235 MHz, 6-30 dB gain, ±2.5 V to ±5 V supply, DC-Coupled VGA and Differential Output Amplifier, QFN-40"
 			(at 0 -1.27 0)
 			(effects
 				(font
