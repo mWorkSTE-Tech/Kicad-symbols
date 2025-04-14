@@ -287387,7 +287387,7 @@
 				)
 			)
 		)
-		(property "Value" "SS-7388H22-NF-50"
+		(property "Value" "RJ45_StewartConnector_SS-7388H22-NF-50"
 			(at 0 0 0)
 			(effects
 				(font
@@ -287404,7 +287404,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cinch.com/media/drawings/products/ethernet-usb/dr-stw-ss-7388h22-nf-50.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -287413,7 +287413,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4 Port Ethernet Connector"
 			(at 0 0 0)
 			(effects
 				(font
@@ -287428,6 +287428,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "ki_keywords" "ethernet rj45 "
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "RJ45*Bel*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(symbol "RJ45_StewartConnector_SS-7388H22-NF-50_0_1"
