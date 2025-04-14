@@ -287379,7 +287379,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(property "Reference" "U"
+		(property "Reference" "J"
 			(at 0 0 0)
 			(effects
 				(font
@@ -287395,7 +287395,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_RJ:RJ45_Bel_SS-7388H22-NF-50_Horizontal"
 			(at 0 0 0)
 			(effects
 				(font
@@ -287420,6 +287420,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RJ45_StewartConnector_SS-7388H22-NF-50_0_1"
@@ -287547,16 +287555,34 @@
 		)
 		(symbol "RJ45_StewartConnector_SS-7388H22-NF-50_1_1"
 			(pin passive line
-				(at 12.7 8.89 180)
-				(length 5.08)
-				(name "~"
+				(at 0 -15.24 90)
+				(length 3.81)
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8_P0"
+				(number "SH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 12.7 8.89 180)
+				(length 5.08)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "UL8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287567,14 +287593,14 @@
 			(pin passive line
 				(at 12.7 6.35 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "7_P0"
+				(number "UL7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287585,14 +287611,14 @@
 			(pin passive line
 				(at 12.7 3.81 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "6_P0"
+				(number "UL6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287603,14 +287629,14 @@
 			(pin passive line
 				(at 12.7 1.27 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "5_P0"
+				(number "UL5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287621,14 +287647,14 @@
 			(pin passive line
 				(at 12.7 -1.27 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4_P0"
+				(number "UL4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287639,14 +287665,14 @@
 			(pin passive line
 				(at 12.7 -3.81 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3_P0"
+				(number "UL3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287657,14 +287683,14 @@
 			(pin passive line
 				(at 12.7 -6.35 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2_P0"
+				(number "UL2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287675,14 +287701,14 @@
 			(pin passive line
 				(at 12.7 -8.89 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1_P0"
+				(number "UL1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287695,14 +287721,14 @@
 			(pin passive line
 				(at 12.7 8.89 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8_P1"
+				(number "UR8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287713,14 +287739,14 @@
 			(pin passive line
 				(at 12.7 6.35 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "7_P1"
+				(number "UR7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287731,14 +287757,14 @@
 			(pin passive line
 				(at 12.7 3.81 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "6_P1"
+				(number "UR6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287749,14 +287775,14 @@
 			(pin passive line
 				(at 12.7 1.27 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "5_P1"
+				(number "UR5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287767,14 +287793,14 @@
 			(pin passive line
 				(at 12.7 -1.27 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4_P1"
+				(number "UR4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287785,14 +287811,14 @@
 			(pin passive line
 				(at 12.7 -3.81 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3_P1"
+				(number "UR3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287803,14 +287829,14 @@
 			(pin passive line
 				(at 12.7 -6.35 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2_P1"
+				(number "UR2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287821,14 +287847,14 @@
 			(pin passive line
 				(at 12.7 -8.89 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1_P1"
+				(number "UR1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287841,14 +287867,14 @@
 			(pin passive line
 				(at 12.7 8.89 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8_P2"
+				(number "LL8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287859,14 +287885,14 @@
 			(pin passive line
 				(at 12.7 6.35 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "7_P2"
+				(number "LL7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287877,14 +287903,14 @@
 			(pin passive line
 				(at 12.7 3.81 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "6_P2"
+				(number "LL6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287895,14 +287921,14 @@
 			(pin passive line
 				(at 12.7 1.27 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "5_P2"
+				(number "LL5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287913,14 +287939,14 @@
 			(pin passive line
 				(at 12.7 -1.27 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4_P2"
+				(number "LL4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287931,14 +287957,14 @@
 			(pin passive line
 				(at 12.7 -3.81 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3_P2"
+				(number "LL3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287949,14 +287975,14 @@
 			(pin passive line
 				(at 12.7 -6.35 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2_P2"
+				(number "LL2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287967,14 +287993,14 @@
 			(pin passive line
 				(at 12.7 -8.89 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1_P2"
+				(number "LL1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -287987,14 +288013,14 @@
 			(pin passive line
 				(at 12.7 8.89 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8_P3"
+				(number "LR8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -288005,14 +288031,14 @@
 			(pin passive line
 				(at 12.7 6.35 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "7_P3"
+				(number "LR7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -288023,14 +288049,14 @@
 			(pin passive line
 				(at 12.7 3.81 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "6_P3"
+				(number "LR6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -288041,14 +288067,14 @@
 			(pin passive line
 				(at 12.7 1.27 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "5_P3"
+				(number "LR5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -288059,14 +288085,14 @@
 			(pin passive line
 				(at 12.7 -1.27 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4_P3"
+				(number "LR4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -288077,14 +288103,14 @@
 			(pin passive line
 				(at 12.7 -3.81 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3_P3"
+				(number "LR3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -288095,14 +288121,14 @@
 			(pin passive line
 				(at 12.7 -6.35 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2_P3"
+				(number "LR2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -288113,14 +288139,14 @@
 			(pin passive line
 				(at 12.7 -8.89 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1_P3"
+				(number "LR1"
 					(effects
 						(font
 							(size 1.27 1.27)
