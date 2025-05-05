@@ -84882,7 +84882,7 @@
 				)
 			)
 		)
-		(property "Value" "LD1117"
+		(property "Value" "LD1117_TO220"
 			(at 0 3.175 0)
 			(effects
 				(font
@@ -84918,7 +84918,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "REGULATOR LDO"
+		(property "ki_keywords" "low-dropout-regulator"
 			(at 0 0 0)
 			(effects
 				(font
