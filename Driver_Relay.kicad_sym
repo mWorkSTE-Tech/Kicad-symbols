@@ -1757,7 +1757,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "relay"
+		(property "ki_keywords" "Relay Driver"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2675,8 +2675,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPL7407LAD"
-			(at 2.032 13.716 0)
+		(property "Value" "TPL7407LAPW"
+			(at 1.524 13.716 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2710,7 +2710,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "relay"
+		(property "ki_keywords" "Relay Driver"
 			(at 0 0 0)
 			(effects
 				(font
