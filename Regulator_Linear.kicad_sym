@@ -84927,7 +84927,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*TO*220-3*"
+		(property "ki_fp_filters" "*TO*220?3*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -146014,7 +146014,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*TO*220-3*"
+		(property "ki_fp_filters" "*TO*220?3*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -146079,7 +146079,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*TO*220-3*"
+		(property "ki_fp_filters" "*TO*220?3*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -146144,7 +146144,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*TO*220-3*"
+		(property "ki_fp_filters" "*TO*220?3*"
 			(at 0 0 0)
 			(effects
 				(font
