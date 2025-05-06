@@ -145940,7 +145940,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "low-dropout-regulator"
+		(property "ki_keywords" "low-dropout-regulator ldo"
 			(at 0 0 0)
 			(effects
 				(font
