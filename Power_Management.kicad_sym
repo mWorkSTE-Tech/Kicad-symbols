@@ -35037,7 +35037,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "2.7..18V, 2A, 79mohms On-Resistance Load Switch With Thermal Protection, SOT23-6"
+		(property "Description" "2.7..18V, 2A, 79mohms On-Resistance Load Switch With Thermal Protection, SOT-23-6"
 			(at 0 0 0)
 			(effects
 				(font
@@ -35046,7 +35046,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "thermal-protection"
+		(property "ki_keywords" "thermal-protection QOD quick-output-discharge"
 			(at 0 0 0)
 			(effects
 				(font
@@ -35225,7 +35225,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "2.7-18V, 79mohms On-Resistance Load Switch With Thermal Protection, WSON-6"
+		(property "Description" "2.7..18V, 3A, 79mohms On-Resistance Load Switch With Thermal Protection, WSON-6"
 			(at 0 0 0)
 			(effects
 				(font
@@ -35234,7 +35234,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "load switch thermal protection"
+		(property "ki_keywords" "load switch thermal protection QOD quick-output-discharge"
 			(at 0 0 0)
 			(effects
 				(font
