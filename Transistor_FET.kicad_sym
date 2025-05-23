@@ -6297,304 +6297,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BSS138"
-		(pin_names
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(property "Reference" "Q"
-			(at 5.08 1.905 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 5.08 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 5.08 -1.905 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 5.08 -3.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "N-Channel MOSFET"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23*"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(symbol "BSS138_0_1"
-			(polyline
-				(pts
-					(xy 0.254 1.905) (xy 0.254 -1.905)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.254 0) (xy -2.54 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.762 2.286) (xy 0.762 1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.762 0.508) (xy 0.762 -0.508)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.762 -1.27) (xy 0.762 -2.286)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(circle
-				(center 1.651 0)
-				(radius 2.794)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 2.54) (xy 2.54 1.778)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 1.778)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(circle
-				(center 2.54 -1.778)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "BSS138_1_1"
-			(pin input line
-				(at -5.08 0 0)
-				(length 2.54)
-				(name "G"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "D"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "BSS214NW"
 		(pin_names
 			(hide yes)
@@ -43673,7 +43375,7 @@
 		)
 	)
 	(symbol "2N7002"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -43742,7 +43444,7 @@
 		)
 	)
 	(symbol "2N7002E"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -43811,7 +43513,7 @@
 		)
 	)
 	(symbol "2N7002H"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -43880,7 +43582,7 @@
 		)
 	)
 	(symbol "2N7002K"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -43949,7 +43651,7 @@
 		)
 	)
 	(symbol "AO3400A"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -44777,7 +44479,7 @@
 		)
 	)
 	(symbol "BS170F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -44846,7 +44548,7 @@
 		)
 	)
 	(symbol "BS870"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -47813,7 +47515,7 @@
 		)
 	)
 	(symbol "BSN20"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -48020,7 +47722,7 @@
 		)
 	)
 	(symbol "BSS123"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -48089,7 +47791,7 @@
 		)
 	)
 	(symbol "BSS127S"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -48130,6 +47832,75 @@
 			)
 		)
 		(property "Description" "0.07A Id, 600V Vds, N-Channel MOSFET, SOT-23"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "N-Channel MOSFET"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol "BSS138"
+		(extends "Q_NMOS_GSD")
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 -1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 5.08 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
 			(at 0 0 0)
 			(effects
 				(font
@@ -57196,7 +56967,7 @@
 		)
 	)
 	(symbol "DMG2302U"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57265,7 +57036,7 @@
 		)
 	)
 	(symbol "DMG3402L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57334,7 +57105,7 @@
 		)
 	)
 	(symbol "DMG3404L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57403,7 +57174,7 @@
 		)
 	)
 	(symbol "DMG3406L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57472,7 +57243,7 @@
 		)
 	)
 	(symbol "DMG3414U"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57541,7 +57312,7 @@
 		)
 	)
 	(symbol "DMG3418L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57610,7 +57381,7 @@
 		)
 	)
 	(symbol "DMN10H220L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57679,7 +57450,7 @@
 		)
 	)
 	(symbol "DMN10H700S"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57748,7 +57519,7 @@
 		)
 	)
 	(symbol "DMN13H750S"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57817,7 +57588,7 @@
 		)
 	)
 	(symbol "DMN2040U"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57886,7 +57657,7 @@
 		)
 	)
 	(symbol "DMN2041L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -57955,7 +57726,7 @@
 		)
 	)
 	(symbol "DMN2050L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58024,7 +57795,7 @@
 		)
 	)
 	(symbol "DMN2056U"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58093,7 +57864,7 @@
 		)
 	)
 	(symbol "DMN2058U"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58162,7 +57933,7 @@
 		)
 	)
 	(symbol "DMN2075U"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58231,7 +58002,7 @@
 		)
 	)
 	(symbol "DMN2230U"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58300,7 +58071,7 @@
 		)
 	)
 	(symbol "DMN24H11DS"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58369,7 +58140,7 @@
 		)
 	)
 	(symbol "DMN24H3D5L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58438,7 +58209,7 @@
 		)
 	)
 	(symbol "DMN3042L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58507,7 +58278,7 @@
 		)
 	)
 	(symbol "DMN3051L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58576,7 +58347,7 @@
 		)
 	)
 	(symbol "DMN30H4D0L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58645,7 +58416,7 @@
 		)
 	)
 	(symbol "DMN3110S"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58714,7 +58485,7 @@
 		)
 	)
 	(symbol "DMN3150L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58783,7 +58554,7 @@
 		)
 	)
 	(symbol "DMN3300U"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58852,7 +58623,7 @@
 		)
 	)
 	(symbol "DMN3404L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -58921,7 +58692,7 @@
 		)
 	)
 	(symbol "DMN6075S"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -59058,7 +58829,7 @@
 		)
 	)
 	(symbol "DMN6140L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -59127,7 +58898,7 @@
 		)
 	)
 	(symbol "DMN61D8LQ"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -59196,7 +58967,7 @@
 		)
 	)
 	(symbol "DMN67D7L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -59265,7 +59036,7 @@
 		)
 	)
 	(symbol "DMN67D8L"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -69063,7 +68834,7 @@
 		)
 	)
 	(symbol "IRLML0030"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -69132,7 +68903,7 @@
 		)
 	)
 	(symbol "IRLML2060"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -69270,7 +69041,7 @@
 		)
 	)
 	(symbol "IRLML6244"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -69817,7 +69588,7 @@
 		)
 	)
 	(symbol "MMBF170"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -72833,7 +72604,7 @@
 		)
 	)
 	(symbol "Si1308EDL"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -73799,7 +73570,7 @@
 		)
 	)
 	(symbol "T2N7002AK"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -73898,7 +73669,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.taiwansemi.com/products/datasheet/TSM2301A_C15.pdf"
+		(property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/TSM2301A_C15.pdf"
 			(at 5.08 -3.81 0)
 			(effects
 				(font
@@ -73937,7 +73708,7 @@
 		)
 	)
 	(symbol "TSM2302CX"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -73967,7 +73738,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.taiwansemi.com/products/datasheet/TSM2302CX_E1608.pdf"
+		(property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/TSM2302CX_F2406.pdf"
 			(at 5.08 -3.81 0)
 			(effects
 				(font
@@ -74006,7 +73777,7 @@
 		)
 	)
 	(symbol "VN10LF"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74282,7 +74053,7 @@
 		)
 	)
 	(symbol "ZVN3306F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74351,7 +74122,7 @@
 		)
 	)
 	(symbol "ZVN3310F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74420,7 +74191,7 @@
 		)
 	)
 	(symbol "ZVN3320F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74489,7 +74260,7 @@
 		)
 	)
 	(symbol "ZVN4106F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74558,7 +74329,7 @@
 		)
 	)
 	(symbol "ZXM61N02F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74627,7 +74398,7 @@
 		)
 	)
 	(symbol "ZXM61N03F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74696,7 +74467,7 @@
 		)
 	)
 	(symbol "ZXMN10A07F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74765,7 +74536,7 @@
 		)
 	)
 	(symbol "ZXMN2A01F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74834,7 +74605,7 @@
 		)
 	)
 	(symbol "ZXMN2A14F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74903,7 +74674,7 @@
 		)
 	)
 	(symbol "ZXMN2B01F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -74972,7 +74743,7 @@
 		)
 	)
 	(symbol "ZXMN2B14FH"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -75041,7 +74812,7 @@
 		)
 	)
 	(symbol "ZXMN2F30FH"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -75110,7 +74881,7 @@
 		)
 	)
 	(symbol "ZXMN2F34FH"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -75179,7 +74950,7 @@
 		)
 	)
 	(symbol "ZXMN3A01F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -75248,7 +75019,7 @@
 		)
 	)
 	(symbol "ZXMN3A14F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -75317,7 +75088,7 @@
 		)
 	)
 	(symbol "ZXMN3B01F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -75386,7 +75157,7 @@
 		)
 	)
 	(symbol "ZXMN3B14F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -75455,7 +75226,7 @@
 		)
 	)
 	(symbol "ZXMN3F30FH"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
@@ -75524,7 +75295,7 @@
 		)
 	)
 	(symbol "ZXMN6A07F"
-		(extends "BSS138")
+		(extends "Q_NMOS_GSD")
 		(property "Reference" "Q"
 			(at 5.08 1.905 0)
 			(effects
