@@ -14813,7 +14813,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin input line
 				(at -7.62 -17.78 90)
 				(length 2.54)
 				(name "SENSE_A"
@@ -14831,7 +14831,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin input line
 				(at -5.08 -17.78 90)
 				(length 2.54)
 				(name "SENSE_B"
@@ -15159,7 +15159,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin input line
 				(at -10.16 -17.78 90)
 				(length 2.54)
 				(name "SENSE_A"
@@ -15177,7 +15177,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin input line
 				(at -7.62 -17.78 90)
 				(length 2.54)
 				(name "SENSE_B"
