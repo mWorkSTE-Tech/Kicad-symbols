@@ -14621,9 +14621,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "L298HN"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -14979,9 +14976,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "L298P"
-		(pin_names
-			(offset 1.016)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
