@@ -15031,7 +15031,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "Package*SO:HSOP*20*1EP*11.0x15.9mm*P1.27mm*SlugDown*"
+		(property "ki_fp_filters" "Package*SO:HSOP*1EP*11.0x15.9mm*P1.27mm*SlugDown*"
 			(at 0 0 0)
 			(effects
 				(font
