@@ -14995,7 +14995,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:HSOP-20-1EP_11.0x15.9mm_P1.27mm_SlugDown"
 			(at 3.81 6.35 0)
 			(effects
 				(font
@@ -15023,6 +15023,15 @@
 			)
 		)
 		(property "ki_keywords" "H-bridge motor driver"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Package_SO:HSOP-20-1EP_11.0x15.9mm_P1.27mm_SlugDown*"
 			(at 0 0 0)
 			(effects
 				(font
