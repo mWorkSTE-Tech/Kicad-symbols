@@ -10762,7 +10762,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "Xilinx*CSG48*7.0x7.0mm*Layout7x7*P0.8mm"
+		(property "ki_fp_filters" "Xilinx*CSG48*7.0x7.0mm*Layout7x7*P0.8mm*"
 			(at 0 0 0)
 			(effects
 				(font
