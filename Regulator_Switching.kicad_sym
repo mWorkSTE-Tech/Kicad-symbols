@@ -4852,7 +4852,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "2A 2.2MHz PFM Buck DC/DC"
+		(property "ki_keywords" "2.2MHz PFM DC/DC"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4938,26 +4938,8 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at 10.16 2.54 180)
-				(length 2.54)
-				(name "SW"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at 10.16 0 180)
+				(at 10.16 2.54 180)
 				(length 2.54)
 				(name "OUT"
 					(effects
@@ -4967,6 +4949,24 @@
 					)
 				)
 				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "SW"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5043,7 +5043,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "2A 2.2MHz PFM Buck DC/DC"
+		(property "ki_keywords" "2.2MHz PFM DC/DC"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5129,26 +5129,8 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin open_collector line
 				(at 10.16 2.54 180)
-				(length 2.54)
-				(name "SW"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 10.16 0 180)
 				(length 2.54)
 				(name "PG"
 					(effects
@@ -5158,6 +5140,24 @@
 					)
 				)
 				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "SW"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -111509,7 +111509,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "2A 2.2MHz PWM Buck DC/DC"
+		(property "ki_keywords" "2.2MHz PWM DC/DC"
 			(at 0 0 0)
 			(effects
 				(font
@@ -111574,7 +111574,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "2A 2.2MHz PWM Buck DC/DC"
+		(property "ki_keywords" "2.2MHz PWM DC/DC"
 			(at 0 0 0)
 			(effects
 				(font
@@ -111639,7 +111639,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "3A 2.2MHz PFM/PWM Buck DC/DC"
+		(property "ki_keywords" "2.2MHz PFM/PWM DC/DC AP61300QZ6"
 			(at 0 0 0)
 			(effects
 				(font
@@ -111704,7 +111704,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "3A 2.2MHz PFM/PWM Buck DC/DC"
+		(property "ki_keywords" "2.2MHz PFM/PWM DC/DC AP61302QZ6"
 			(at 0 0 0)
 			(effects
 				(font
@@ -169465,136 +169465,6 @@
 			)
 		)
 		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol "AP61300QZ6"
-		(extends "AP61300Z6")
-		(property "Reference" "U"
-			(at -7.62 6.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AP61300QZ6"
-			(at 7.112 -6.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
-			(at 0 8.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/datasheet/download/AP61300Q+AP61302Q.pdf"
-			(at 0 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2.4V-5.5V input voltage, 0.6V-3.6V adjustable output voltage, 3A output current, Low IQ Synchronous Buck Converter, PFM/PWM, Automotive Compliant, SOT-563"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "3A 2.2MHz PFM/PWM Buck DC/DC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "SOT?563*"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol "AP61302QZ6"
-		(extends "AP61302Z6")
-		(property "Reference" "U"
-			(at -7.62 6.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AP61302QZ6"
-			(at 7.112 -6.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
-			(at 0 8.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/datasheet/download/AP61300Q+AP61302Q.pdf"
-			(at 0 -17.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "2.4V-5.5V input voltage, 0.6V-3.6V adjustable output voltage, 3A output current, Low IQ Synchronous Buck Converter, PFM/PWM, Power Good Indicator, Automotive Compliant, SOT-563"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "3A 2.2MHz PFM/PWM Buck DC/DC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "SOT?563*"
 			(at 0 0 0)
 			(effects
 				(font
