@@ -61208,7 +61208,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1W DC/DC converter unregulated, 10.8-13.2V input, ±12V fixed output voltage, 10mA each output, 1.5kVDC isolation, SMD-10"
+		(property "Description" "1W DC/DC converter unregulated, 10.8-13.2V input, ±12V fixed output voltage, 42mA each output, 1.5kVDC isolation, SMD-10"
 			(at 0 0 0)
 			(effects
 				(font
