@@ -5470,9 +5470,6 @@
 		(embedded_fonts no)
 	)
 	(symbol "DS3502"
-		(pin_names
-			(offset 0.762)
-		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
