@@ -5539,7 +5539,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "TSSOP*4.4x5mm*P0.65mm*"
+		(property "ki_fp_filters" "MSOP*3x3mm*P0.5mm*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5660,7 +5660,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 10.16 270)
+				(at -2.54 10.16 270)
 				(length 2.54)
 				(name "VCC"
 					(effects
