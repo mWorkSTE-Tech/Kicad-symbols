@@ -47100,7 +47100,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "Dual LDO Regulator Adj Fixed Positive"
+		(property "ki_keywords" "TLV751 Dual LDO Regulator Adj Positive"
 			(at 0 0 0)
 			(effects
 				(font
