@@ -27000,7 +27000,7 @@
 			)
 		)
 		(property "Value" "MIC94080YFT"
-			(at 5.334 -6.604 0)
+			(at 6.604 -6.604 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27025,7 +27025,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Side Load Switch, 2A, 67mOhm, Ultra-Fast Turn-On, 0.85 mm x 0.85 mm FTDFN Package"
+		(property "Description" "High-Side Load Switch, 2A, 67mOhm, Ultra-Fast Turn-On, 0.85 mm x 0.85 mm package, FTDFN-4"
 			(at -0.254 -10.668 0)
 			(effects
 				(font
@@ -27034,7 +27034,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "High-Side Load Switch"
+		(property "ki_keywords" "Microchip"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49173,8 +49173,8 @@
 				)
 			)
 		)
-		(property "Value" "MIC94080YFT"
-			(at 5.334 -6.604 0)
+		(property "Value" "MIC94081YFT"
+			(at 6.604 -6.604 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49199,7 +49199,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Side Load Switch, 2A, 67mOhm, Ultra-Fast Turn-On, Auto-Discharge, 0.85 mm x 0.85 mm FTDFN Package"
+		(property "Description" "High-Side Load Switch, 2A, 67mOhm, Ultra-Fast Turn-On, Auto-Discharge, 0.85 mm x 0.85 mm package, FTDFN-4"
 			(at -0.254 -10.668 0)
 			(effects
 				(font
@@ -49208,7 +49208,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "High-Side Load Switch Auto-Discharge"
+		(property "ki_keywords" "Microchip"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49237,8 +49237,8 @@
 				)
 			)
 		)
-		(property "Value" "MIC94080YFT"
-			(at 5.334 -6.604 0)
+		(property "Value" "MIC94082YFT"
+			(at 6.604 -6.604 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49263,7 +49263,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Side Load Switch, 2A, 67mOhm, 800 μs Soft-Start, 0.85 mm x 0.85 mm FTDFN Package"
+		(property "Description" "High-Side Load Switch, 2A, 67mOhm, 800 μs Soft-Start, 0.85 mm x 0.85 mm package, FTDFN-4"
 			(at -0.254 -10.668 0)
 			(effects
 				(font
@@ -49272,7 +49272,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "High-Side Load Switch  Soft-Start"
+		(property "ki_keywords" "Microchip"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49301,8 +49301,8 @@
 				)
 			)
 		)
-		(property "Value" "MIC94080YFT"
-			(at 5.334 -6.604 0)
+		(property "Value" "MIC94083YFT"
+			(at 6.604 -6.604 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49327,7 +49327,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Side Load Switch, 2A, 67mOhm, 800 μs Soft-Start, Auto-Discharge, 0.85 mm x 0.85 mm FTDFN Package"
+		(property "Description" "High-Side Load Switch, 2A, 67mOhm, 800 μs Soft-Start, Auto-Discharge, 0.85 mm x 0.85 mm package, FTDFN-4"
 			(at -0.254 -10.668 0)
 			(effects
 				(font
@@ -49336,7 +49336,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "High-Side Load Switch Soft-Start Auto-Discharge"
+		(property "ki_keywords" "Microchip"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49365,8 +49365,8 @@
 				)
 			)
 		)
-		(property "Value" "MIC94080YFT"
-			(at 5.334 -6.604 0)
+		(property "Value" "MIC94084YFT"
+			(at 6.858 -6.604 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49391,7 +49391,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Side Load Switch, 2A, 67mOhm, 120 μs Soft-Start, 0.85 mm x 0.85 mm FTDFN Package"
+		(property "Description" "High-Side Load Switch, 2A, 67mOhm, 120 μs Soft-Start, 0.85 mm x 0.85 mm package, FTDFN-4"
 			(at -0.254 -10.668 0)
 			(effects
 				(font
@@ -49400,7 +49400,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "High-Side Load Switch Soft-Start"
+		(property "ki_keywords" "Microchip"
 			(at 0 0 0)
 			(effects
 				(font
@@ -49429,8 +49429,8 @@
 				)
 			)
 		)
-		(property "Value" "MIC94080YFT"
-			(at 5.334 -6.604 0)
+		(property "Value" "MIC94085YFT"
+			(at 6.858 -6.604 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49455,7 +49455,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Side Load Switch, 2A, 67mOhm, 120 μs Soft-Start, Auto-Discharge, 0.85 mm x 0.85 mm FTDFN Package"
+		(property "Description" "High-Side Load Switch, 2A, 67mOhm, 120 μs Soft-Start, Auto-Discharge, 0.85 mm x 0.85 mm package, FTDFN-4"
 			(at -0.254 -10.668 0)
 			(effects
 				(font
@@ -49464,7 +49464,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "High-Side Load Switch Soft-Start Auto-Discharge"
+		(property "ki_keywords" "Microchip"
 			(at 0 0 0)
 			(effects
 				(font
