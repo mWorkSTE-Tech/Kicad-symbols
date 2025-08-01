@@ -3742,7 +3742,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_GPS:ublox_LGA-53_4.5x4.5mm_Layout9x9_P0.5mm"
+		(property "Footprint" "Package_LGA:ublox_LGA-53_4.5x4.5mm_Layout9x9_P0.5mm"
 			(at 0 0 0)
 			(effects
 				(font
