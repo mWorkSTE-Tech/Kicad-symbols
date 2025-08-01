@@ -347854,6 +347854,24 @@
 			(pin bidirectional line
 				(at 20.32 -2.54 180)
 				(length 5.08)
+				(name "RX2-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 -5.08 180)
+				(length 5.08)
 				(name "RX1-"
 					(effects
 						(font
@@ -347870,43 +347888,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -5.08 180)
-				(length 5.08)
-				(name "RX1+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
 				(at 20.32 -10.16 180)
-				(length 5.08)
-				(name "TX1-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 20.32 -12.7 180)
 				(length 5.08)
 				(name "TX1+"
 					(effects
@@ -347924,16 +347906,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -17.78 180)
+				(at 20.32 -12.7 180)
 				(length 5.08)
-				(name "RX2-"
+				(name "TX2+"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "A10"
+				(number "B2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -347942,7 +347924,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -20.32 180)
+				(at 20.32 -17.78 180)
 				(length 5.08)
 				(name "RX2+"
 					(effects
@@ -347960,16 +347942,34 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -25.4 180)
+				(at 20.32 -20.32 180)
 				(length 5.08)
-				(name "TX2-"
+				(name "RX1+"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "B3"
+				(number "B11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 20.32 -25.4 180)
+				(length 5.08)
+				(name "TX1-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -347980,14 +347980,14 @@
 			(pin bidirectional line
 				(at 20.32 -27.94 180)
 				(length 5.08)
-				(name "TX2+"
+				(name "TX2-"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "B2"
+				(number "B3"
 					(effects
 						(font
 							(size 1.27 1.27)
