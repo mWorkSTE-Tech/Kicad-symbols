@@ -25400,7 +25400,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -10.16 15.24 0)
+			(at -10.16 12.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25409,7 +25409,7 @@
 			)
 		)
 		(property "Value" "SC18IS604PW"
-			(at 2.54 15.24 0)
+			(at 4.318 12.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25464,7 +25464,7 @@
 		)
 		(symbol "SC18IS604PW_1_1"
 			(rectangle
-				(start -10.16 12.7)
+				(start -10.16 10.16)
 				(end 10.16 -12.7)
 				(stroke
 					(width 0.254)
@@ -25475,88 +25475,16 @@
 				)
 			)
 			(pin input line
-				(at -12.7 10.16 0)
+				(at -12.7 7.62 0)
 				(length 2.54)
-				(name "VREFP"
+				(name "~{RESET}"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "15"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -12.7 5.08 0)
-				(length 2.54)
-				(name "SCLK"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -12.7 2.54 0)
-				(length 2.54)
-				(name "MOSI"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -12.7 0 0)
-				(length 2.54)
-				(name "MISO"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -12.7 -2.54 0)
-				(length 2.54)
-				(name "~{CS}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25565,7 +25493,7 @@
 				)
 			)
 			(pin open_collector line
-				(at -12.7 -7.62 0)
+				(at -12.7 2.54 0)
 				(length 2.54)
 				(name "~{INT}"
 					(effects
@@ -25583,16 +25511,70 @@
 				)
 			)
 			(pin input line
-				(at -12.7 -10.16 0)
+				(at -12.7 -2.54 0)
 				(length 2.54)
-				(name "~{RESET}"
+				(name "SCLK"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "MOSI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -12.7 -7.62 0)
+				(length 2.54)
+				(name "MISO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "~{CS}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25601,7 +25583,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 15.24 270)
+				(at 0 12.7 270)
 				(length 2.54)
 				(name "V_{DD}"
 					(effects
@@ -25636,8 +25618,26 @@
 					)
 				)
 			)
+			(pin input line
+				(at 2.54 12.7 270)
+				(length 2.54)
+				(name "VREFP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output line
-				(at 12.7 10.16 180)
+				(at 12.7 7.62 180)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -25655,7 +25655,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 7.62 180)
+				(at 12.7 5.08 180)
 				(length 2.54)
 				(name "SDA"
 					(effects
@@ -25673,7 +25673,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 2.54 180)
+				(at 12.7 0 180)
 				(length 2.54)
 				(name "GPIO0"
 					(effects
@@ -25691,7 +25691,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 0 180)
+				(at 12.7 -2.54 180)
 				(length 2.54)
 				(name "GPIO1"
 					(effects
@@ -25709,7 +25709,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 -2.54 180)
+				(at 12.7 -5.08 180)
 				(length 2.54)
 				(name "GPIO2"
 					(effects
@@ -25727,7 +25727,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 -5.08 180)
+				(at 12.7 -7.62 180)
 				(length 2.54)
 				(name "GPIO3"
 					(effects
@@ -25745,7 +25745,7 @@
 				)
 			)
 			(pin input line
-				(at 12.7 -7.62 180)
+				(at 12.7 -10.16 180)
 				(length 2.54)
 				(name "GPIO4"
 					(effects
