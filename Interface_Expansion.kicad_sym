@@ -25435,7 +25435,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SPI to I2C interface, 5x GPIO, +1.71 to +3.6V, TSSOP-16"
+		(property "Description" "SPI to I2C interface, 5 GPIO, +1.71 to +3.6V supply, TSSOP-16"
 			(at 0 -16.51 0)
 			(effects
 				(font
@@ -25444,7 +25444,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "NXP"
+		(property "ki_keywords" "NXP bus-bridge"
 			(at 0 0 0)
 			(effects
 				(font
