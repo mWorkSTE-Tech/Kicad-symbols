@@ -16104,17 +16104,17 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at -10.16 2.54 0)
 				(length 2.54)
-				(name "Remote"
+				(name "BUS"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16125,14 +16125,14 @@
 			(pin input line
 				(at -10.16 -2.54 0)
 				(length 2.54)
-				(name "BUS"
+				(name "Remote"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16384,17 +16384,17 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at -10.16 2.54 0)
 				(length 2.54)
-				(name "Remote"
+				(name "BUS"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16405,14 +16405,14 @@
 			(pin input line
 				(at -10.16 -2.54 0)
 				(length 2.54)
-				(name "BUS"
+				(name "Remote"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16456,7 +16456,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_out line
 				(at 10.16 0 180)
 				(length 2.54)
 				(name "Com"
