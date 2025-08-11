@@ -32490,7 +32490,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
@@ -32509,7 +32509,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at 0 -12.7 90)
 				(length 2.54)
 				(hide yes)
