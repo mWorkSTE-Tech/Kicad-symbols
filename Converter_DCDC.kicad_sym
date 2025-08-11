@@ -15290,7 +15290,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 10.16 0 180)
 				(length 2.54)
 				(name "Trim"
@@ -15570,7 +15570,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin passive line
 				(at 10.16 0 180)
 				(length 2.54)
 				(name "Com"
