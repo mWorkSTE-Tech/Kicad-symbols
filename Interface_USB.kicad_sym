@@ -2848,7 +2848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "USB HUB controller, UART, QSOP-16"
+		(property "Description" "USB HUB controller, QSOP-16"
 			(at 0 0 0)
 			(effects
 				(font
