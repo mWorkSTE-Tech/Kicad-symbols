@@ -3249,26 +3249,8 @@
 			)
 		)
 		(symbol "CH334U_0_0"
-			(pin passive line
-				(at -12.7 17.78 0)
-				(length 2.54)
-				(name "VDD33"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin bidirectional line
-				(at -12.7 12.7 0)
+				(at -12.7 15.24 0)
 				(length 2.54)
 				(name "DPU+"
 					(effects
@@ -3286,7 +3268,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 10.16 0)
+				(at -12.7 12.7 0)
 				(length 2.54)
 				(name "DMU-"
 					(effects
@@ -3304,7 +3286,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 5.08 0)
+				(at -12.7 7.62 0)
 				(length 2.54)
 				(name "LED4/SDA"
 					(effects
@@ -3322,7 +3304,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -12.7 2.54 0)
+				(at -12.7 5.08 0)
 				(length 2.54)
 				(name "LED3/SCL"
 					(effects
@@ -3340,7 +3322,7 @@
 				)
 			)
 			(pin output line
-				(at -12.7 0 0)
+				(at -12.7 2.54 0)
 				(length 2.54)
 				(name "LED2"
 					(effects
@@ -3358,7 +3340,7 @@
 				)
 			)
 			(pin output line
-				(at -12.7 -2.54 0)
+				(at -12.7 0 0)
 				(length 2.54)
 				(name "LED1"
 					(effects
@@ -3394,7 +3376,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 -20.32 0)
+				(at -12.7 -17.78 0)
 				(length 2.54)
 				(name "XO"
 					(effects
@@ -3430,24 +3412,6 @@
 				)
 			)
 			(pin power_in line
-				(at 0 27.94 270)
-				(length 2.54)
-				(name "V5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
 				(at 0 -27.94 90)
 				(length 2.54)
 				(name "GND"
@@ -3458,6 +3422,24 @@
 					)
 				)
 				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 27.94 270)
+				(length 2.54)
+				(name "V5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3624,35 +3606,17 @@
 			)
 		)
 		(symbol "CH334U_1_0"
-			(pin passive line
-				(at -12.7 20.32 0)
+			(pin input line
+				(at -12.7 -5.08 0)
 				(length 2.54)
-				(name "VDD33"
+				(name "~{RESET}/CDP"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -12.7 -7.62 0)
-				(length 2.54)
-				(name "~{PWREN}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "25"
+				(number "17"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3661,7 +3625,7 @@
 				)
 			)
 			(pin input line
-				(at -12.7 -10.16 0)
+				(at -12.7 -7.62 0)
 				(length 2.54)
 				(name "~{OVCUR}"
 					(effects
@@ -3678,17 +3642,54 @@
 					)
 				)
 			)
-			(pin input line
-				(at -12.7 -15.24 0)
+			(pin output line
+				(at -12.7 -10.16 0)
 				(length 2.54)
-				(name "~{RESET}/CDP"
+				(name "~{PWREN}"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "17"
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 27.94 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "VDD33_OUT" power_out line)
+			)
+			(pin power_in line
+				(at 0 27.94 270)
+				(length 2.54)
+				(name "VDD33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
 					(effects
 						(font
 							(size 1.27 1.27)
