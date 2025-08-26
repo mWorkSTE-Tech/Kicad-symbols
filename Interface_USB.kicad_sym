@@ -3660,10 +3660,10 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin power_out line
 				(at -2.54 27.94 270)
 				(length 2.54)
-				(name "VDD33"
+				(name "VDD33_{LDO}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3677,7 +3677,7 @@
 						)
 					)
 				)
-				(alternate "VDD33_OUT" power_out line)
+				(alternate "VDD33" power_in line)
 			)
 			(pin power_in line
 				(at 0 27.94 270)
