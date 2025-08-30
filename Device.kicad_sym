@@ -147667,7 +147667,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R_* RV_*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -147803,7 +147803,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*NTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block* R_*"
+		(property "ki_fp_filters" "R_* RV_*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -148051,15 +148051,6 @@
 			)
 		)
 		(property "ki_keywords" "thermistor NTC resistor sensor RTD"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "*NTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -148372,15 +148363,6 @@
 			)
 		)
 		(property "ki_keywords" "thermistor NTC resistor sensor RTD"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "*NTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -148755,7 +148737,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*NTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block* R_*"
+		(property "ki_fp_filters" "R_* RV_*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -149062,7 +149044,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*PTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block* R_*"
+		(property "ki_fp_filters" "R_* RV_*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -149310,15 +149292,6 @@
 			)
 		)
 		(property "ki_keywords" "resistor PTC thermistor sensor RTD"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "PIN_ARRAY_3X1 bornier3 TerminalBlock*3pol"
 			(at 0 0 0)
 			(effects
 				(font
@@ -149631,15 +149604,6 @@
 			)
 		)
 		(property "ki_keywords" "resistor PTC thermistor sensor RTD"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "PIN_ARRAY_4X1 bornier4 TerminalBlock*4pol"
 			(at 0 0 0)
 			(effects
 				(font
@@ -150015,7 +149979,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*PTC* *Thermistor* PIN?ARRAY* bornier* *Terminal?Block* R_*"
+		(property "ki_fp_filters" "R_* RV_*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -150322,7 +150286,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "R_*"
+		(property "ki_fp_filters" "R_* RV_*"
 			(at 0 0 0)
 			(effects
 				(font
