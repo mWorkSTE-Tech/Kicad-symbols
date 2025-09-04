@@ -15054,7 +15054,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at -9.652 11.43 0)
+			(at -9.652 13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15062,7 +15062,7 @@
 			)
 		)
 		(property "Value" "TEP150-7211UIR"
-			(at 1.778 11.43 0)
+			(at 1.778 13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15116,14 +15116,26 @@
 		)
 		(symbol "TEP150-7211UIR_0_1"
 			(rectangle
-				(start -10.16 10.16)
-				(end 10.16 -10.16)
+				(start -10.16 12.7)
+				(end 10.16 -12.7)
 				(stroke
 					(width 0.254)
 					(type default)
 				)
 				(fill
 					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 12.7) (xy 0 11.43)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(polyline
@@ -15222,10 +15234,22 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy 0 -10.16) (xy 0 -11.43)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 		)
 		(symbol "TEP150-7211UIR_1_0"
 			(pin power_in line
-				(at -12.7 7.62 0)
+				(at -12.7 10.16 0)
 				(length 2.54)
 				(name "+Vin"
 					(effects
@@ -15242,26 +15266,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -12.7 3.81 0)
-				(length 2.54)
-				(name "BUS"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at -12.7 1.27 0)
+				(at -12.7 2.54 0)
 				(length 2.54)
 				(name "Pulse_Out"
 					(effects
@@ -15278,8 +15284,26 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "BUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin input line
-				(at -12.7 -1.27 0)
+				(at -12.7 -2.54 0)
 				(length 2.54)
 				(name "UVLO"
 					(effects
@@ -15296,26 +15320,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at -12.7 -3.81 0)
-				(length 2.54)
-				(name "Remote"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin power_in line
-				(at -12.7 -7.62 0)
+				(at -12.7 -10.16 0)
 				(length 2.54)
 				(name "-Vin"
 					(effects
@@ -15333,7 +15339,7 @@
 				)
 			)
 			(pin power_out line
-				(at -1.27 -12.7 90)
+				(at -1.27 -15.24 90)
 				(length 2.54)
 				(name "Case"
 					(effects
@@ -15351,7 +15357,7 @@
 				)
 			)
 			(pin power_out line
-				(at 12.7 7.62 180)
+				(at 12.7 10.16 180)
 				(length 2.54)
 				(name "+Vout"
 					(effects
@@ -15369,7 +15375,7 @@
 				)
 			)
 			(pin input line
-				(at 12.7 5.08 180)
+				(at 12.7 7.62 180)
 				(length 2.54)
 				(name "+Sense"
 					(effects
@@ -15405,7 +15411,25 @@
 				)
 			)
 			(pin input line
-				(at 12.7 -5.08 180)
+				(at 12.7 -2.54 180)
+				(length 2.54)
+				(name "Remote"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 -7.62 180)
 				(length 2.54)
 				(name "-Sense"
 					(effects
@@ -15423,7 +15447,7 @@
 				)
 			)
 			(pin power_out line
-				(at 12.7 -7.62 180)
+				(at 12.7 -10.16 180)
 				(length 2.54)
 				(name "-Vout"
 					(effects
