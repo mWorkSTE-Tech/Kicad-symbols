@@ -15339,7 +15339,7 @@
 				)
 			)
 			(pin power_out line
-				(at -1.27 -15.24 90)
+				(at 0 -15.24 90)
 				(length 2.54)
 				(name "Case"
 					(effects
