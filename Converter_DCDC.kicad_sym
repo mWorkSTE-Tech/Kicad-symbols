@@ -15333,6 +15333,24 @@
 				)
 			)
 			(pin power_out line
+				(at -1.27 -12.7 90)
+				(length 2.54)
+				(name "Case"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
 				(at 12.7 7.62 180)
 				(length 2.54)
 				(name "+Vout"
