@@ -5509,7 +5509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Digital potentiometer, 128 position, single output, I2C interface"
+		(property "Description" "Digital potentiometer, 128 position, single output, I2C interface, non-volatile with EEPROM"
 			(at 0 0 0)
 			(effects
 				(font
