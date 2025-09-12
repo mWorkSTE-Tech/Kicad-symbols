@@ -5518,7 +5518,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "digital potentiometer High-Voltage Analog"
+		(property "ki_keywords" "High-Voltage digital potentiometer Analog Maxim nonvolatile"
 			(at 0 0 0)
 			(effects
 				(font
