@@ -4329,6 +4329,15 @@
 				(hide yes)
 			)
 		)
+		(property "ki_fp_filters" "*Texas_DDF0008A_SOT-8_1.6x2.9mm*P0.65mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(symbol "MSPM0C110xSDDF_1_1"
 			(rectangle
 				(start -10.16 11.43)
@@ -4527,6 +4536,15 @@
 			)
 		)
 		(property "Description" "ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, WSON8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "*WSON-8-1EP*2x2mm*P0.5mm*"
 			(at 0 0 0)
 			(effects
 				(font
