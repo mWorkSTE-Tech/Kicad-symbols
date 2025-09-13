@@ -4320,7 +4320,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, WSON8"
+		(property "Description" "ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, 8 SOT"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4329,7 +4329,16 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*Texas*DDF0008A*SOT*881.6x2.9mm*P0.65mm*"
+		(property "ki_keywords" "texas"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "*Texas*DDF0008A*SOT*8*1.6x2.9mm*P0.65mm*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4536,6 +4545,15 @@
 			)
 		)
 		(property "Description" "ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, WSON8"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "texas"
 			(at 0 0 0)
 			(effects
 				(font
