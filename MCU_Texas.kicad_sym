@@ -4485,7 +4485,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -7.62 180)
 				(length 2.54)
 				(name "PA27/A0"
@@ -4728,7 +4728,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin bidirectional line
 				(at 12.7 -7.62 180)
 				(length 2.54)
 				(name "PA27/A0"
