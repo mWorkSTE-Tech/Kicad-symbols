@@ -1869,7 +1869,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Single-Channel 1-Wire Master with Adjustable Timing and Sleep Mode, SOT-23-6"
+		(property "Description" "I2C to 1-Wire bridge, single-channel (master device), adjustable timing and sleep mode, SOT-23-6"
 			(at 0 -12.7 0)
 			(effects
 				(font
