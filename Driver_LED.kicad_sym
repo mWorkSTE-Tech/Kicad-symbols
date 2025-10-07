@@ -833,7 +833,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOP-16_3.9x9.9mm_P1.27mm"
+		(property "Footprint" "Package_SO:STC_SOP-16_3.9x9.9mm_P1.27mm"
 			(at 0 0.254 0)
 			(effects
 				(font
@@ -851,7 +851,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Digital tube driver and keyboard scan (common cathode only), SOP-16"
+		(property "Description" "Digital tube driver and keyboard scan (common cathode only), SOIC-16 (SOP-16)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -860,7 +860,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "WCH Nixie I2C"
+		(property "ki_keywords" "WCH Nixie-tube cold-cathode-display I2C"
 			(at 0 0 0)
 			(effects
 				(font
@@ -869,7 +869,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "SO*-16*"
+		(property "ki_fp_filters" "*SO*3.9x9.9mm*P1.27mm*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -36203,7 +36203,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.4x7.8mm_Mask2.4x2.98mm"
+		(property "Footprint" "Package_SO:HTSSOP-24-1EP_4.4x7.8mm_P0.65mm_EP3.4x7.8mm_Mask2.44x3.42mm_ThermalVias"
 			(at 0 0 0)
 			(effects
 				(font
@@ -36221,7 +36221,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "16-channel, 12bit ES-PWM, constant-current sink LED driver, HTSSOP-24"
+		(property "Description" "16-channel, 12-bit ES-PWM, constant-current sink LED driver, HTSSOP-24"
 			(at 0 0 0)
 			(effects
 				(font
@@ -36230,7 +36230,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "led driver"
+		(property "ki_keywords" "Texas-Instruments"
 			(at 0 0 0)
 			(effects
 				(font
@@ -36239,7 +36239,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "HTSSOP*4.4x7.8mm*P0.65mm*"
+		(property "ki_fp_filters" "*HTSSOP*1EP?4.4x7.8mm?P0.65mm*Mask2.44x3.42mm*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -41066,6 +41066,194 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "TPS92200D1DDC"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 10.668 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS92200D1DDC"
+			(at 0 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps92200.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1.5A Synchronous Buck LED Driver, PWM dimming, 4V to 30V supply, SOT-23-6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "Texas-Instruments"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TPS92200D1DDC_1_1"
+			(rectangle
+				(start -7.62 7.62)
+				(end 7.62 -7.62)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_in line
+				(at -10.16 5.08 0)
+				(length 2.54)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -5.08 0)
+				(length 2.54)
+				(name "DIM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 10.16 5.08 180)
+				(length 2.54)
+				(name "SW"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "BOOT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -5.08 180)
+				(length 2.54)
+				(name "FB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "TPS92612DBV"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -44642,6 +44830,70 @@
 			)
 		)
 		(property "ki_fp_filters" "Texas*RHA0040B*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol "TPS92200D2DDC"
+		(extends "TPS92200D1DDC")
+		(property "Reference" "U"
+			(at 6.35 8.636 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS92200D2DDC"
+			(at 9.398 -8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps92200.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1.5A Synchronous Buck LED Driver, analog dimming, 4V to 30V supply, SOT-23-6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "Texas-Instruments"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
 			(at 0 0 0)
 			(effects
 				(font
