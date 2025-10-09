@@ -41259,7 +41259,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 0 9.398 0)
+			(at 0 10.414 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41267,14 +41267,14 @@
 			)
 		)
 		(property "Value" "TPS92511DDA"
-			(at 0.254 7.366 0)
+			(at 0.254 8.636 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
+		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.3x2.3mm_ThermalVias"
 			(at 0 3.81 0)
 			(effects
 				(font
@@ -41301,7 +41301,16 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "Texas Instruments,"
+		(property "ki_keywords" "Texas-Instruments"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "HSOP*1EP*2.3x2.3mm*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -41311,8 +41320,8 @@
 			)
 		)
 		(symbol "TPS92511DDA_1_0"
-			(pin power_in line
-				(at -8.89 -3.81 0)
+			(pin passive line
+				(at -5.08 -10.16 90)
 				(length 2.54)
 				(hide yes)
 				(name "GND"
@@ -41333,8 +41342,8 @@
 		)
 		(symbol "TPS92511DDA_1_1"
 			(rectangle
-				(start -6.35 6.35)
-				(end 6.35 -6.35)
+				(start -7.62 7.62)
+				(end 7.62 -7.62)
 				(stroke
 					(width 0.254)
 					(type solid)
@@ -41344,7 +41353,7 @@
 				)
 			)
 			(pin power_out line
-				(at -8.89 3.81 0)
+				(at -10.16 5.08 0)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -41361,26 +41370,8 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -8.89 1.27 0)
-				(length 2.54)
-				(name "PGND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
-				(at -8.89 -1.27 0)
+				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "IADJ"
 					(effects
@@ -41397,8 +41388,26 @@
 					)
 				)
 			)
+			(pin input line
+				(at -10.16 0 0)
+				(length 2.54)
+				(name "DIM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin power_in line
-				(at -8.89 -3.81 0)
+				(at -2.54 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -41416,7 +41425,25 @@
 				)
 			)
 			(pin power_in line
-				(at 8.89 3.81 180)
+				(at 2.54 -10.16 90)
+				(length 2.54)
+				(name "PGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 10.16 5.08 180)
 				(length 2.54)
 				(name "VIN"
 					(effects
@@ -41434,7 +41461,7 @@
 				)
 			)
 			(pin input line
-				(at 8.89 1.27 180)
+				(at 10.16 0 180)
 				(length 2.54)
 				(name "LX"
 					(effects
@@ -41452,25 +41479,7 @@
 				)
 			)
 			(pin input line
-				(at 8.89 -1.27 180)
-				(length 2.54)
-				(name "DIM"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 8.89 -3.81 180)
+				(at 10.16 -5.08 180)
 				(length 2.54)
 				(name "FS"
 					(effects
