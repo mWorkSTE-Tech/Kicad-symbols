@@ -41310,7 +41310,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "HSOP*1EP*2.3x2.3mm*"
+		(property "ki_fp_filters" "*3.9x4.9mm?P1.27mm?EP2.3x2.3mm*"
 			(at 0 0 0)
 			(effects
 				(font
