@@ -41292,7 +41292,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "500-mA, 65-V Common Anode Constant Current Buck LED Driver Without External Current Sensing Resistor"
+		(property "Description" "500mA, 65V Constant Current Buck LED Driver, SOIC-8 / SOP-8 (Texas DDA0008A)"
 			(at 0 0 0)
 			(effects
 				(font
