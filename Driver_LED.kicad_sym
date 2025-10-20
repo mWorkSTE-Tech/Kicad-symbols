@@ -41274,7 +41274,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.3x2.3mm_ThermalVias"
+		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias"
 			(at 0 3.81 0)
 			(effects
 				(font
@@ -41310,7 +41310,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*3.9x4.9mm?P1.27mm?EP2.3x2.3mm*"
+		(property "ki_fp_filters" "SOIC*1EP*3.9x4.9mm*P1.27mm*"
 			(at 0 0 0)
 			(effects
 				(font
